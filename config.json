@@ -6,6 +6,12 @@
     {
       "url": "https://metrolinktrains.com/globalassets/about/gtfs/gtfs.zip"
     },
+    {
+      "url": "https://foothilltransit.rideralerts.com/myStop/GTFS-Zip.ashx"
+    },
+    {
+      "url": "https://rt.pasadenatransit.net/rtt/public/resource/gtfs.zip"
+    },
 
     {
       "url": "https://www.octa.net/current/google_transit.zip",

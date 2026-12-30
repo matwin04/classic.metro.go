@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "type": "module",
-  "main": "server.js",
+  "main": "main.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node main.js",
+    "dev": "nodemon main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "private": true,
@@ -14,6 +15,7 @@
     "express": "^5.2.1",
     "express-handlebars": "^8.0.4",
     "gtfs": "^4.18.2",
+    "nodemon": "^3.1.15",
     "ws": "^8.19.0"
   }
 }
